@@ -1,0 +1,13 @@
+.env
+.env.*
+venv/
+**/__pycache__/
+*.pyc
+node_modules/
+generated_files/
+logs/
+*.xlsx
+dist/
+build/
+.DS_Store
+Thumbs.db

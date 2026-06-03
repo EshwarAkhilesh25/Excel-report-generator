@@ -1,0 +1,70 @@
+{
+  "title": "REST API Concepts",
+  "rows": [
+    {
+      "concept": "REST (Representational State Transfer)",
+      "description": "Architectural style for designing networked applications using HTTP methods",
+      "example": "APIs that follow REST principles like Twitter API, GitHub API"
+    },
+    {
+      "concept": "HTTP Methods",
+      "description": "Standard methods for performing operations on resources",
+      "example": "GET (retrieve), POST (create), PUT (update), DELETE (remove)"
+    },
+    {
+      "concept": "Resource",
+      "description": "Entity or object that can be accessed via API, identified by URI",
+      "example": "/users/123, /products/456, /orders/789"
+    },
+    {
+      "concept": "URI (Uniform Resource Identifier)",
+      "description": "Unique address that identifies a resource on the server",
+      "example": "https://api.example.com/users/123"
+    },
+    {
+      "concept": "HTTP Status Codes",
+      "description": "Standard codes indicating the result of an HTTP request",
+      "example": "200 OK, 201 Created, 400 Bad Request, 404 Not Found, 500 Server Error"
+    },
+    {
+      "concept": "JSON (JavaScript Object Notation)",
+      "description": "Lightweight data format commonly used for API request/response bodies",
+      "example": "{\"name\": \"John\", \"age\": 30}"
+    },
+    {
+      "concept": "Statelessness",
+      "description": "REST principle where each request contains all information needed to understand it",
+      "example": "No server-side session state, client sends authentication with each request"
+    },
+    {
+      "concept": "Idempotency",
+      "description": "Property where multiple identical requests have the same effect as a single request",
+      "example": "PUT and DELETE methods are idempotent, POST is not"
+    },
+    {
+      "concept": "Authentication",
+      "description": "Process of verifying the identity of a client making API requests",
+      "example": "API keys, OAuth 2.0 tokens, JWT (JSON Web Tokens)"
+    },
+    {
+      "concept": "Rate Limiting",
+      "description": "Limiting the number of API requests a client can make in a time period",
+      "example": "1000 requests per hour per API key"
+    },
+    {
+      "concept": "Pagination",
+      "description": "Splitting large result sets into smaller pages for efficient data retrieval",
+      "example": "?page=1&limit=20, ?offset=0&limit=50"
+    },
+    {
+      "concept": "Versioning",
+      "description": "Managing different versions of an API to maintain backward compatibility",
+      "example": "/api/v1/users, /api/v2/users"
+    },
+    {
+      "concept": "HATEOAS (Hypermedia as the Engine of Application State)",
+      "description": "REST constraint where responses contain links to related resources",
+      "example": "Including \"next\" and \"previous\" links in paginated responses"
+    }
+  ]
+}

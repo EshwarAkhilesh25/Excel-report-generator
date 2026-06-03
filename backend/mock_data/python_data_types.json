@@ -1,0 +1,55 @@
+{
+  "title": "Python Data Types",
+  "rows": [
+    {
+      "concept": "int",
+      "description": "Integer numbers, whole numbers without decimal points",
+      "example": "42, -7, 0"
+    },
+    {
+      "concept": "float",
+      "description": "Floating-point numbers, numbers with decimal points",
+      "example": "3.14, -0.001, 2.0"
+    },
+    {
+      "concept": "str",
+      "description": "String, sequence of characters enclosed in quotes",
+      "example": "'Hello', \"World\", '123'"
+    },
+    {
+      "concept": "bool",
+      "description": "Boolean, represents True or False values",
+      "example": "True, False"
+    },
+    {
+      "concept": "list",
+      "description": "Ordered collection of items, mutable",
+      "example": "[1, 2, 3], ['a', 'b', 'c']"
+    },
+    {
+      "concept": "tuple",
+      "description": "Ordered collection of items, immutable",
+      "example": "(1, 2, 3), ('x', 'y')"
+    },
+    {
+      "concept": "dict",
+      "description": "Dictionary, key-value pairs",
+      "example": "{'name': 'John', 'age': 30}"
+    },
+    {
+      "concept": "set",
+      "description": "Unordered collection of unique items",
+      "example": "{1, 2, 3}, {'a', 'b', 'c'}"
+    },
+    {
+      "concept": "None",
+      "description": "Represents absence of a value",
+      "example": "None"
+    },
+    {
+      "concept": "complex",
+      "description": "Complex numbers with real and imaginary parts",
+      "example": "3+4j, 1-2j"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Database Normalization",
+  "rows": [
+    {
+      "concept": "Normalization",
+      "description": "Process of organizing data to reduce redundancy and improve data integrity",
+      "example": "Splitting a large table into smaller, related tables"
+    },
+    {
+      "concept": "First Normal Form (1NF)",
+      "description": "Ensures each column contains atomic values and each record is unique",
+      "example": "Removing repeating groups, ensuring each cell holds a single value"
+    },
+    {
+      "concept": "Second Normal Form (2NF)",
+      "description": "Must be in 1NF and all non-key attributes depend on the entire primary key",
+      "example": "Removing partial dependencies in composite key tables"
+    },
+    {
+      "concept": "Third Normal Form (3NF)",
+      "description": "Must be in 2NF and no transitive dependencies of non-key attributes",
+      "example": "Separating columns that depend on other non-key columns"
+    },
+    {
+      "concept": "Boyce-Codd Normal Form (BCNF)",
+      "description": "Stronger version of 3NF addressing certain anomalies",
+      "example": "Handling cases where multiple candidate keys exist"
+    },
+    {
+      "concept": "Primary Key",
+      "description": "Unique identifier for each record in a table",
+      "example": "user_id in users table, order_id in orders table"
+    },
+    {
+      "concept": "Foreign Key",
+      "description": "Field that references the primary key of another table, establishing relationships",
+      "example": "user_id in orders table referencing users.user_id"
+    },
+    {
+      "concept": "Functional Dependency",
+      "description": "Relationship between attributes where one attribute determines another",
+      "example": "employee_id determines employee_name"
+    },
+    {
+      "concept": "Transitive Dependency",
+      "description": "When A determines B, and B determines C, then A determines C",
+      "example": "zip_code determines city, city determines state"
+    },
+    {
+      "concept": "Redundancy",
+      "description": "Duplication of data in the database, which normalization aims to eliminate",
+      "example": "Storing customer address in multiple order records"
+    },
+    {
+      "concept": "Anomaly",
+      "description": "Problems that arise in poorly normalized databases",
+      "example": "Insertion anomaly, update anomaly, deletion anomaly"
+    },
+    {
+      "concept": "Denormalization",
+      "description": "Intentionally introducing redundancy for performance benefits",
+      "example": "Adding computed columns or pre-joined tables for read-heavy workloads"
+    },
+    {
+      "concept": "Entity-Relationship Diagram",
+      "description": "Visual representation of tables and their relationships",
+      "example": "Diagram showing users, orders, products with connecting lines"
+    }
+  ]
+}

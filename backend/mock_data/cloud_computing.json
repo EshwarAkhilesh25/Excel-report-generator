@@ -1,0 +1,55 @@
+{
+  "title": "Cloud Computing Service Models",
+  "rows": [
+    {
+      "concept": "IaaS (Infrastructure as a Service)",
+      "description": "Provides virtualized computing resources over the internet",
+      "example": "AWS EC2, Google Compute Engine, Azure Virtual Machines"
+    },
+    {
+      "concept": "PaaS (Platform as a Service)",
+      "description": "Provides platform for developers to build and deploy applications",
+      "example": "Google App Engine, AWS Elastic Beanstalk, Heroku"
+    },
+    {
+      "concept": "SaaS (Software as a Service)",
+      "description": "Delivers software applications over the internet on a subscription basis",
+      "example": "Google Workspace, Microsoft 365, Salesforce"
+    },
+    {
+      "concept": "FaaS (Function as a Service)",
+      "description": "Serverless compute service for running event-driven code",
+      "example": "AWS Lambda, Google Cloud Functions, Azure Functions"
+    },
+    {
+      "concept": "DBaaS (Database as a Service)",
+      "description": "Managed database service with automated maintenance",
+      "example": "Amazon RDS, Google Cloud SQL, Azure Database"
+    },
+    {
+      "concept": "CaaS (Container as a Service)",
+      "description": "Managed container orchestration and deployment platform",
+      "example": "Google Kubernetes Engine, AWS EKS, Azure AKS"
+    },
+    {
+      "concept": "STaaS (Storage as a Service)",
+      "description": "Cloud storage services for data persistence",
+      "example": "Amazon S3, Google Cloud Storage, Azure Blob Storage"
+    },
+    {
+      "concept": "MaaS (Monitoring as a Service)",
+      "description": "Cloud-based monitoring and alerting services",
+      "example": "Datadog, New Relic, AWS CloudWatch"
+    },
+    {
+      "concept": "SECaaS (Security as a Service)",
+      "description": "Cloud-based security services and solutions",
+      "example": "Cloudflare, Zscaler, AWS Shield"
+    },
+    {
+      "concept": "NaaS (Network as a Service)",
+      "description": "Network infrastructure services delivered over the cloud",
+      "example": "AWS VPC, Google VPC, Azure VNet"
+    }
+  ]
+}

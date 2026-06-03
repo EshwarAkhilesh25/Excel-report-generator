@@ -1,0 +1,30 @@
+{
+  "title": "Default Template",
+  "rows": [
+    {
+      "concept": "Overview",
+      "description": "Introduction to the topic",
+      "example": "General Example"
+    },
+    {
+      "concept": "Key Components",
+      "description": "Important elements of the topic",
+      "example": "Sample Use Case"
+    },
+    {
+      "concept": "Core Concepts",
+      "description": "Fundamental principles and ideas",
+      "example": "Practical Application"
+    },
+    {
+      "concept": "Benefits",
+      "description": "Advantages and positive aspects",
+      "example": "Real-world Benefit"
+    },
+    {
+      "concept": "Challenges",
+      "description": "Common difficulties and limitations",
+      "example": "Mitigation Strategy"
+    }
+  ]
+}

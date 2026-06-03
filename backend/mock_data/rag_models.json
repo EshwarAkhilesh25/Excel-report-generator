@@ -1,0 +1,65 @@
+{
+  "title": "RAG Models",
+  "rows": [
+    {
+      "concept": "Retrieval",
+      "description": "Process of searching and retrieving relevant documents from a knowledge base",
+      "example": "Using vector similarity search to find documents matching a query"
+    },
+    {
+      "concept": "Augmented",
+      "description": "Enhancing the prompt with retrieved context before sending to LLM",
+      "example": "Adding relevant document excerpts to the user's question"
+    },
+    {
+      "concept": "Generation",
+      "description": "LLM generates response based on the augmented prompt with retrieved context",
+      "example": "GPT-4 answering a question using provided document context"
+    },
+    {
+      "concept": "Vector Database",
+      "description": "Specialized database for storing and searching high-dimensional vector embeddings",
+      "example": "Pinecone, Weaviate, ChromaDB, FAISS"
+    },
+    {
+      "concept": "Embeddings",
+      "description": "Numerical representations of text that capture semantic meaning",
+      "example": "Converting sentences into 768-dimensional vectors using sentence-transformers"
+    },
+    {
+      "concept": "Chunking",
+      "description": "Breaking large documents into smaller pieces for better retrieval",
+      "example": "Splitting a PDF into 500-character overlapping chunks"
+    },
+    {
+      "concept": "Similarity Search",
+      "description": "Finding vectors most similar to a query vector using distance metrics",
+      "example": "Using cosine similarity to find top-k most relevant document chunks"
+    },
+    {
+      "concept": "Context Window",
+      "description": "Maximum amount of text an LLM can process in a single request",
+      "example": "GPT-4's 8k or 32k token context limit"
+    },
+    {
+      "concept": "Reranking",
+      "description": "Refining retrieved results to improve relevance and accuracy",
+      "example": "Using cross-encoder model to rerank top 20 retrieved documents"
+    },
+    {
+      "concept": "Hybrid Search",
+      "description": "Combining vector search with keyword search for better results",
+      "example": "Using both semantic search and BM25 for document retrieval"
+    },
+    {
+      "concept": "Knowledge Base",
+      "description": "Collection of documents and data used for retrieval in RAG systems",
+      "example": "Company wiki, product documentation, research papers"
+    },
+    {
+      "concept": "Prompt Engineering",
+      "description": "Designing effective prompts to guide LLM responses with retrieved context",
+      "example": "Structuring prompts with system instructions, context, and user query"
+    }
+  ]
+}

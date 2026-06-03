@@ -1,0 +1,50 @@
+{
+  "title": "Java Data Types",
+  "rows": [
+    {
+      "concept": "byte",
+      "description": "8-bit signed integer, range -128 to 127",
+      "example": "byte b = 100;"
+    },
+    {
+      "concept": "short",
+      "description": "16-bit signed integer, range -32768 to 32767",
+      "example": "short s = 10000;"
+    },
+    {
+      "concept": "int",
+      "description": "32-bit signed integer, range -2^31 to 2^31-1",
+      "example": "int i = 100000;"
+    },
+    {
+      "concept": "long",
+      "description": "64-bit signed integer, range -2^63 to 2^63-1",
+      "example": "long l = 100000L;"
+    },
+    {
+      "concept": "float",
+      "description": "32-bit floating-point, single-precision",
+      "example": "float f = 3.14f;"
+    },
+    {
+      "concept": "double",
+      "description": "64-bit floating-point, double-precision",
+      "example": "double d = 3.14159;"
+    },
+    {
+      "concept": "boolean",
+      "description": "Represents true or false values",
+      "example": "boolean flag = true;"
+    },
+    {
+      "concept": "char",
+      "description": "16-bit Unicode character",
+      "example": "char c = 'A';"
+    },
+    {
+      "concept": "String",
+      "description": "Sequence of characters, not a primitive but commonly used",
+      "example": "String s = \"Hello\";"
+    }
+  ]
+}

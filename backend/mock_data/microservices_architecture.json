@@ -1,0 +1,70 @@
+{
+  "title": "Microservices Architecture",
+  "rows": [
+    {
+      "concept": "Microservice",
+      "description": "Small, independent service that focuses on a specific business capability",
+      "example": "User service, Order service, Payment service"
+    },
+    {
+      "concept": "Service Decomposition",
+      "description": "Breaking down a monolithic application into smaller, manageable services",
+      "example": "Splitting e-commerce app into product, order, inventory, and shipping services"
+    },
+    {
+      "concept": "API Gateway",
+      "description": "Single entry point for all client requests, routing to appropriate microservices",
+      "example": "Kong, NGINX, AWS API Gateway"
+    },
+    {
+      "concept": "Service Discovery",
+      "description": "Mechanism for services to find and communicate with each other dynamically",
+      "example": "Consul, Eureka, etcd"
+    },
+    {
+      "concept": "Containerization",
+      "description": "Packaging services with their dependencies into containers for consistency",
+      "example": "Docker containers for each microservice"
+    },
+    {
+      "concept": "Orchestration",
+      "description": "Managing and coordinating containerized microservices at scale",
+      "example": "Kubernetes, Docker Swarm"
+    },
+    {
+      "concept": "Inter-service Communication",
+      "description": "Methods for microservices to communicate with each other",
+      "example": "REST APIs, gRPC, message queues (RabbitMQ, Kafka)"
+    },
+    {
+      "concept": "Data Consistency",
+      "description": "Ensuring data remains consistent across distributed microservices",
+      "example": "Saga pattern, event sourcing, distributed transactions"
+    },
+    {
+      "concept": "Fault Tolerance",
+      "description": "Ability of system to continue operating despite failures of individual services",
+      "example": "Circuit breakers, retries, bulkheads"
+    },
+    {
+      "concept": "Scalability",
+      "description": "Ability to handle increased load by adding more service instances",
+      "example": "Horizontal scaling with Kubernetes HPA (Horizontal Pod Autoscaler)"
+    },
+    {
+      "concept": "Observability",
+      "description": "Monitoring and understanding system behavior through logs, metrics, and traces",
+      "example": "Prometheus, Grafana, ELK Stack, Jaeger"
+    },
+    {
+      "concept": "CI/CD Pipeline",
+      "description": "Automated process for building, testing, and deploying microservices",
+      "example": "Jenkins, GitLab CI, GitHub Actions"
+    },
+    {
+      "concept": "Configuration Management",
+      "description": "Managing configuration across multiple microservice environments",
+      "example": "Spring Cloud Config, Consul KV store, environment variables"
+    }
+  ]
+}

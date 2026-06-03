@@ -1,0 +1,60 @@
+{
+  "title": "OAuth 2.0 Components and Flow",
+  "rows": [
+    {
+      "concept": "Resource Owner",
+      "description": "The entity that owns the protected resource and can grant access to it",
+      "example": "A user who wants to share their photos with a third-party app"
+    },
+    {
+      "concept": "Client",
+      "description": "Application requesting access to protected resources on behalf of the resource owner",
+      "example": "A mobile app wanting to access a user's Google Calendar"
+    },
+    {
+      "concept": "Authorization Server",
+      "description": "Server that issues access tokens to clients after authenticating the resource owner",
+      "example": "Google's OAuth 2.0 authorization server"
+    },
+    {
+      "concept": "Resource Server",
+      "description": "Server hosting protected resources that accepts access tokens",
+      "example": "Google's API server that serves calendar data"
+    },
+    {
+      "concept": "Authorization Code",
+      "description": "Temporary credential issued by authorization server, exchanged for access token",
+      "example": "Code received after user approves app access"
+    },
+    {
+      "concept": "Access Token",
+      "description": "Credential used to access protected resources on behalf of resource owner",
+      "example": "Bearer token sent in API requests"
+    },
+    {
+      "concept": "Refresh Token",
+      "description": "Long-lived credential used to obtain new access tokens without user interaction",
+      "example": "Token stored securely to get new access tokens when they expire"
+    },
+    {
+      "concept": "Scope",
+      "description": "Defines the specific permissions being requested by the client",
+      "example": "read:calendar, write:contacts"
+    },
+    {
+      "concept": "Redirect URI",
+      "description": "URL where authorization server sends the user after authorization",
+      "example": "https://app.example.com/oauth/callback"
+    },
+    {
+      "concept": "Client ID",
+      "description": "Public identifier for the application, used in authorization requests",
+      "example": "apps.googleusercontent.com/123456789"
+    },
+    {
+      "concept": "Client Secret",
+      "description": "Secret known only to the application and authorization server",
+      "example": "GOCSPX-abc123xyz789"
+    }
+  ]
+}
